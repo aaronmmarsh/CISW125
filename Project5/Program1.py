@@ -9,11 +9,8 @@ hurricane_speed= {
     range(96,110):"You are experiencing a level 2 hurricane.",
     range(111,129):"You are experiencing a level 3 hurricane.",
     range(130,157):"You are experiencing a level 4 hurricane.",
-    range(158):"You are experiencing a level 5 hurricane",
+    range(158,1000):"You are experiencing a level 5 hurricane",
 }
-
-
-
 
 # if Hurricane_Sp >=157:
 #     print("You are experiencing a level 5 hurricane! DANGER PLEASE SEEK HELP!")

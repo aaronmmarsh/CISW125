@@ -37,7 +37,7 @@ turns=0
 def menu():
     global turns
     
-    while turns<100:
+    while turns < 100:
 
         print("1. Hunt"),
         print("2. Mine"),
@@ -46,13 +46,13 @@ def menu():
         print("Current Turn: {turns}"),
         choice = input("?:")
 
-        if choice=="1":
+        if choice == "1":
             hunt()
-        elif choice==2:
+        elif choice == 2:
             mine()
-        elif choice==3:
+        elif choice == 3:
             shop()
-        elif choice==4:
+        elif choice == 4:
             quit()
         else:
             print("Invalid Selection!")
@@ -66,7 +66,7 @@ def hunt():
         current_monster=random.choice[monster[monster.values()]]
         print(f"You encounter a {current_monster}!") #used this for extracting random keys https://stackoverflow.com/questions/4859292/how-can-i-get-a-random-key-value-pair-from-a-dictionary
         time.sleep(2)
-        if player(2)>=current_monster:
+        if player["atk"]>=current_monster["health"]:
             print("succuess!") 
 
 menu()
