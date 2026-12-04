@@ -2,9 +2,9 @@ import random
 import time
 
 player={
-    "mana":0,
+    "xp":0,
     "health":20,
-    "atk":5,
+    "atk":20,
     "gold":0,
 }
 
@@ -57,14 +57,22 @@ def menu():
         else:
             print("Invalid Selection!")
 
+def mine():
+    global turns
+
+    gold_found = random.randint(1, 10)
+    player["gold"] += gold_found
+    turns += 1
+    print(f"You mined {gold_found} gold!")
+
 def hunt():
     global turns
     global monster
     global player
-    if turns<5:
-        monster_name=
-        current_monster=random.choice[monster[monster.values()]]
-        print(f"You encounter a {current_monster}!") #used this for extracting random keys https://stackoverflow.com/questions/4859292/how-can-i-get-a-random-key-value-pair-from-a-dictionary
+if turns < 5:
+        monster_name = random.choice(list(monster)[:3])
+        current_monster = monster[monster_name]
+        print(f"You encounter a {monster_name}!") #used this for extracting random keys https://stackoverflow.com/questions/4859292/how-can-i-get-a-random-key-value-pair-from-a-dictionary
         time.sleep(2)
         if player["atk"]>=current_monster["health"]:
             print("succuess!") 
